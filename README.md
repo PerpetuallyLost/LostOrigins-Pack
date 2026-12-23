@@ -1,4 +1,5 @@
 # Lost Origins Modpack
+
 The CurseForge version of the Lost Origins modpack for Minecraft 1.20.1.
 
 Using Modrinth? [Get the pack there](https://modrinth.com/modpack/lostorigins).
@@ -11,4 +12,4 @@ Using Modrinth? [Get the pack there](https://modrinth.com/modpack/lostorigins).
 
 For updates, import the new zip as a new profile & delete the old one.
 
-[Install guide](https://lostorigins.vercel.app/getting-started)
+[Install guide & wiki](https://lostorigins.projectxento.workers.dev/getting-started)
